@@ -21,8 +21,8 @@
             "Seran": {
         "gender": "male"
       },
-            "": {
-        "gender": "female"
+            "Roach": {
+        "gender": "male"
       },
             "": {
         "gender": "female"
@@ -65,6 +65,17 @@
       },
     },
     "terms": {
+     "His Highness":{ "preferred": "Her Highness", "pinned": true},
+     "":{ "preferred": "", "pinned": true},
+          "":{ "preferred": "", "pinned": true},
+          "":{ "preferred": "", "pinned": true},
+          "":{ "preferred": "", "pinned": true},
+          "":{ "preferred": "", "pinned": true},
+          "":{ "preferred": "", "pinned": true},
+          "":{ "preferred": "", "pinned": true},
+          "":{ "preferred": "", "pinned": true},
+          "":{ "preferred": "", "pinned": true},
+     
     }
   }
 }
