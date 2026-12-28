@@ -22,8 +22,8 @@
         "gender": "male"
       }
     },
-    "terms": {
-     "His Highness":{ "preferred": "Her Highness"}
+     "terms": {
+     "His Highness": { "preferred": "Her Highness", "pinned": true,}
     }
   }
 }
