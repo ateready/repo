@@ -15,7 +15,8 @@
     },
     "characters": {
       "Grant": {"gender":"male"},
-      "Anna": {"gender":"female"}
+      "Anna": {"gender":"female"},
+"sanatorium": {"gender":"male"}
     },
      "terms": {
      "His Highness": { "preferred": "Her Highness", "pinned": true }
