@@ -1,7 +1,21 @@
- {
+{
   "wtr-lab.com/en/novel/14370/": {
     "title": "Starting a Path of Bloodshed After Transforming Into Little Red Riding Hood",
-    "novellink": "https://wtr-lab.com/en/novel/114791/starting-a-path-of-bloodshed-after-transforming-into-little-red-riding-hood"
+    "description": "Clear-headed female protagonist spent four years in the highway game before dying and later finding herself back at the start of the game.",
+    "genre": "Apocalypse, Action, Adventure, Game, Supernatural",
+    "novellink": "https://wtr-lab.com/en/novel/114791/starting-a-path-of-bloodshed-after-transforming-into-little-red-riding-hood",
+    "carryParagraphs": 3,
+    "upgrades": {
+      "anchoredFixes": true,
+      "verbBasedWindow": true,
+      "passiveVoice": true,
+      "dialogueSpeaker": true,
+      "roleHeuristicCarry": true,
+      "onlyChangeIfWrong": true,
+      "termMemoryAssist": true,
+      "enforcePinnedTermsOnPlainText": true
+    },
+
     "characters": {
       "Carol": {
         "gender": "female"
@@ -23,7 +37,7 @@
       }
     },
      "terms": {
-     "His Highness": { "preferred": "Her Highness", "pinned": true,}
+     "His Highness": { "preferred": "Her Highness", "pinned": true }
     }
   }
 }
