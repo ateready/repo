@@ -1,10 +1,7 @@
  {
   "wtr-lab.com/en/novel/14370/": {
     "title": "Starting a Path of Bloodshed After Transforming Into Little Red Riding Hood",
-    "description": "idk",
-    "genre": "fantasy, gender-bender, horror, mystery,  psychological, supernatural",
     "novellink": "https://wtr-lab.com/en/novel/114791/starting-a-path-of-bloodshed-after-transforming-into-little-red-riding-hood"
-    "carryParagraphs": 3,
     "characters": {
       "Carol": {
         "gender": "female"
@@ -12,70 +9,21 @@
           "Leona": {
         "gender": "female"
       },
-            "Anna": {
+          "Anna": {
         "gender": "female"
       },
-            "Captain Gale": {
+          "Captain Gale": {
         "gender": "male"
       },
-            "Seran": {
+          "Seran": {
         "gender": "male"
       },
-            "Roach": {
+          "Roach": {
         "gender": "male"
-      },
-            "": {
-        "gender": "female"
-      },
-      "": {
-        "gender": "female"
-      },
-      "": {
-        "gender": "female"
-      },
-            "": {
-        "gender": "female"
-      },
-            "": {
-        "gender": "female"
-      },
-            "": {
-        "gender": "female"
-      },
-            "": {
-        "gender": "female"
-      },
-            "": {
-        "gender": "female"
-      },
-            "": {
-        "gender": "female"
-      },
-            "": {
-        "gender": "female"
-      },
-            "": {
-        "gender": "female"
-      },
-            "": {
-        "gender": "female"
-      },
-            "": {
-        "gender": "female"
-      },
+      }
     },
     "terms": {
-     "His Highness":{ "preferred": "Her Highness"},
-     "":{ "preferred": "", "pinned": true},
-          "":{ "preferred": "", "pinned": true},
-          "":{ "preferred": "", "pinned": true},
-          "":{ "preferred": "", "pinned": true},
-          "":{ "preferred": "", "pinned": true},
-          "":{ "preferred": "", "pinned": true},
-          "":{ "preferred": "", "pinned": true},
-          "":{ "preferred": "", "pinned": true},
-          "":{ "preferred": "", "pinned": true},
-     
+     "His Highness":{ "preferred": "Her Highness"}
     }
   }
 }
