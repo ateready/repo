@@ -65,7 +65,7 @@
       },
     },
     "terms": {
-     "His Highness":{ "preferred": "Her Highness", "pinned": true},
+     "His Highness":{ "preferred": "Her Highness"},
      "":{ "preferred": "", "pinned": true},
           "":{ "preferred": "", "pinned": true},
           "":{ "preferred": "", "pinned": true},
